@@ -91,4 +91,9 @@ coverage.xml
 # Streamlit
 .streamlit/
 
+# Google OAuth / API Credentials
+token.pickle
+*.pickle
+credentials.json
+
 src/data/vector_store
